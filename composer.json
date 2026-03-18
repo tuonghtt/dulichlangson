@@ -1,0 +1,25 @@
+{
+  "name": "your-name/php-mvc-project",
+  "description": "PHP MVC Project with Tailwind CSS and Cloudinary",
+  "type": "project",
+  "require": {
+    "php": ">=8.0",
+    "vlucas/phpdotenv": "^5.5",
+    "cloudinary/cloudinary_php": "^2.10",
+    "resend/resend-php": "^0.1.0",
+    "phpmailer/phpmailer": "^6.9",
+    "codex-team/editor.js": "dev-master",
+    "stripe/stripe-php": "^17.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/",
+      "App\\Config\\": "app/config/",
+      "App\\Models\\": "app/Models/",
+      "App\\Controllers\\": "app/Controllers/"
+    },
+    "files": [
+      "app/config/Permission.php"
+    ]
+  }
+}
